@@ -1,0 +1,495 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\commons\\cloudinarysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\commons\\cloudinarysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\infrastructure\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\infrastructure\\denpendencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\denpendencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\webapi\\controllers\\imagecarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\imagecarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\webapi\\controllers\\authenticationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\authenticationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\webapi\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\webapi\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\viewmodels\\categorydtos\\viewcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\viewmodels\\categorydtos\\viewcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\viewmodels\\cardtos\\viewcardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\viewmodels\\cardtos\\viewcardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8588DD78-1AFE-40AC-A4B4-497A648535AB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D33DF23-680F-454C-9C53-BD416B040616}|Domain\\Domain.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\domain\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D33DF23-680F-454C-9C53-BD416B040616}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D33DF23-680F-454C-9C53-BD416B040616}|Domain\\Domain.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D33DF23-680F-454C-9C53-BD416B040616}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\viewmodels\\apimodelresponsedtos\\apimodelreponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\viewmodels\\apimodelresponsedtos\\apimodelreponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\infrastructure\\repositories\\carrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25DE892-097D-47D2-AD46-DDD9F0F622F9}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\carrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\services\\imagecarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\services\\imagecarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\viewmodels\\cardtos\\createcardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\viewmodels\\cardtos\\createcardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\viewmodels\\imagecardtos\\createimagecardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\viewmodels\\imagecardtos\\createimagecardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|d:\\individualproject\\carmanagerment\\carmanagersystem_api\\carmanagermentsystem_be\\application\\interfaces\\iimagecarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88595E38-3DE2-4989-BACF-EFAB222FB878}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iimagecarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 154,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Repositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Repositories\\IGenericRepository.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Repositories\\IGenericRepository.cs",
+              "RelativeToolTip": "Application\\Repositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T03:13:40.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T03:13:07.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\UnitOfWork.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\UnitOfWork.cs",
+              "RelativeToolTip": "Infrastructure\\UnitOfWork.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T02:38:06.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DenpendencyInjection.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\DenpendencyInjection.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\DenpendencyInjection.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\DenpendencyInjection.cs",
+              "RelativeToolTip": "Infrastructure\\DenpendencyInjection.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T02:37:55.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T02:34:50.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ImageCarsController.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\ImageCarsController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\ImageCarsController.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\ImageCarsController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\ImageCarsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T02:34:50.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthenticationsController.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\AuthenticationsController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\AuthenticationsController.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\AuthenticationsController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\AuthenticationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T02:34:40.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\BaseController.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T02:34:39.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T02:34:26.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ViewCategoryDTO.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\CategoryDTOs\\ViewCategoryDTO.cs",
+              "RelativeDocumentMoniker": "Application\\ViewModels\\CategoryDTOs\\ViewCategoryDTO.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\CategoryDTOs\\ViewCategoryDTO.cs",
+              "RelativeToolTip": "Application\\ViewModels\\CategoryDTOs\\ViewCategoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T02:32:54.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Category.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T02:56:14.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "APIModelReponseDTO.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\APIModelResponseDTOs\\APIModelReponseDTO.cs",
+              "RelativeDocumentMoniker": "Application\\ViewModels\\APIModelResponseDTOs\\APIModelReponseDTO.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\APIModelResponseDTOs\\APIModelReponseDTO.cs",
+              "RelativeToolTip": "Application\\ViewModels\\APIModelResponseDTOs\\APIModelReponseDTO.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA0wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T03:02:02.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Program.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Program.cs",
+              "RelativeToolTip": "WebAPI\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T02:56:19.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ViewCarDTO.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\CarDTOs\\ViewCarDTO.cs",
+              "RelativeDocumentMoniker": "Application\\ViewModels\\CarDTOs\\ViewCarDTO.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\CarDTOs\\ViewCarDTO.cs",
+              "RelativeToolTip": "Application\\ViewModels\\CarDTOs\\ViewCarDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T02:48:55.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CarRepository.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\Repositories\\CarRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\CarRepository.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\Repositories\\CarRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\CarRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T02:43:15.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\Mapper.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Mapper.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Infrastructure\\Mapper.cs",
+              "RelativeToolTip": "Infrastructure\\Mapper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T02:43:01.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\CategoryService.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Application\\Services\\CategoryService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA8wCIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:21:11.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CloudinarySetting.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Commons\\CloudinarySetting.cs",
+              "RelativeDocumentMoniker": "Application\\Commons\\CloudinarySetting.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Commons\\CloudinarySetting.cs",
+              "RelativeToolTip": "Application\\Commons\\CloudinarySetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T02:29:19.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Domain\\Entities\\Car.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Car.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Domain\\Entities\\Car.cs",
+              "RelativeToolTip": "Domain\\Entities\\Car.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA/wB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T12:53:31.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\CarsController.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\WebAPI\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:43:21.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateImageCarDTO.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\ImageCarDTOs\\CreateImageCarDTO.cs",
+              "RelativeDocumentMoniker": "Application\\ViewModels\\ImageCarDTOs\\CreateImageCarDTO.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\ImageCarDTOs\\CreateImageCarDTO.cs",
+              "RelativeToolTip": "Application\\ViewModels\\ImageCarDTOs\\CreateImageCarDTO.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:23:01.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateCarDTO.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\CarDTOs\\CreateCarDTO.cs",
+              "RelativeDocumentMoniker": "Application\\ViewModels\\CarDTOs\\CreateCarDTO.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\ViewModels\\CarDTOs\\CreateCarDTO.cs",
+              "RelativeToolTip": "Application\\ViewModels\\CarDTOs\\CreateCarDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAxwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:22:53.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IImageCarService.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Interfaces\\IImageCarService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IImageCarService.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Interfaces\\IImageCarService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IImageCarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:19:59.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ImageCarService.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Services\\ImageCarService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\ImageCarService.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Services\\ImageCarService.cs",
+              "RelativeToolTip": "Application\\Services\\ImageCarService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwDsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:05:50.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CarService.cs",
+              "DocumentMoniker": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Services\\CarService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\CarService.cs",
+              "ToolTip": "D:\\IndividualProject\\CarManagerment\\CarManagerSystem_API\\CarManagermentSystem_BE\\Application\\Services\\CarService.cs",
+              "RelativeToolTip": "Application\\Services\\CarService.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAkwHgAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:05:20.643Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 207,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
